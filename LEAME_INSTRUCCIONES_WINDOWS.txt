@@ -1,0 +1,32 @@
+================================================================================
+     SISTEMA DE REGISTRO Y PADRON DE AFILIADOS - EJECUTABLES LISTOS
+================================================================================
+
+Este paquete ya viene 100% PRE-COMPILADO con su carpeta "bin" y su ejecutable .exe, 
+exactamente como en los proyectos de Visual Studio. No requiere compilar ni instalar Node.js.
+
+--------------------------------------------------------------------------------
+ARCHIVOS EJECUTABLES LISTOS PARA USAR:
+--------------------------------------------------------------------------------
+
+1. EN LA CARPETA PRINCIPAL (RAIZ):
+   >>> PadronAfiliados.exe <<<
+   (Doble clic y abre directamente la aplicacion)
+
+2. EN LA CARPETA "bin\":
+   >>> bin\PadronAfiliados.exe <<<
+   (Contiene la aplicacion compilada y todos sus recursos estaticos listos)
+
+3. LANZADORES ALTERNATIVOS:
+   - "ABRIR_SISTEMA.bat" -> Abre el sistema con 1 clic en cualquier version de Windows.
+   - "ABRIR_SISTEMA.vbs" -> Acceso directo silencioso.
+
+--------------------------------------------------------------------------------
+COMPATIBILIDAD:
+--------------------------------------------------------------------------------
+- Windows 7 (32-bit y 64-bit)
+- Windows 8 / 8.1
+- Windows 10 (32-bit y 64-bit)
+- Windows 11
+- Funciona 100% Offline (sin conexion a internet).
+================================================================================

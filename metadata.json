@@ -1,0 +1,6 @@
+{
+  "name": "Registro de Datos de Afiliados",
+  "description": "Sistema de gestión, auditoría médica y registro de afiliados con búsqueda ultrarrápida, copiado directo, historial diario y reportes imprimibles.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
